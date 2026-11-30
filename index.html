@@ -1,99 +1,54 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090914">
-<title>LA STORE | Fortnite Trading</title>
-<style>
-:root{--bg:#080812;--panel:#121225;--panel2:#191932;--purple:#a855f7;--blue:#38bdf8;--text:#f7f5ff;--muted:#aaa8c4;--line:#2a2946}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#251044 0,transparent 38%),radial-gradient(ellipse at 5% 30%,#082c48 0,transparent 28%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
-header{position:sticky;top:0;z-index:5;background:#090914eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav{max-width:1120px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-size:27px;font-weight:900;letter-spacing:1px;direction:ltr}.logo b{color:var(--blue)}.logo span{color:var(--purple)}
-nav a{color:var(--muted);text-decoration:none;margin-inline-start:18px;font-size:14px}nav a:hover{color:white}
-.wrap{max-width:1120px;margin:auto;padding:0 22px}
-.hero{padding:78px 0 55px;text-align:center}.eyebrow{display:inline-block;border:1px solid #7140a6;background:#32134b80;color:#e6c8ff;border-radius:30px;padding:8px 15px;font-size:13px}
-h1{font-size:clamp(42px,8vw,76px);line-height:1.05;margin:20px 0 12px;direction:ltr}h1 span{background:linear-gradient(90deg,var(--blue),#c084fc);-webkit-background-clip:text;color:transparent}
-.hero p{color:var(--muted);max-width:600px;margin:0 auto 25px;line-height:1.9}
-.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:bold;cursor:pointer;background:linear-gradient(100deg,#7c3aed,#2563eb);color:white;text-decoration:none;display:inline-block}
-.notice{max-width:850px;margin:0 auto 28px;padding:13px 16px;background:#21172c;border:1px solid #69428b;border-radius:13px;color:#e9d8ff;font-size:13px;line-height:1.8}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 18px}.section-head h2{margin:0;font-size:26px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}
-.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.tools input{flex:1;min-width:180px}
-input,textarea,select{background:#0d0d1c;border:1px solid var(--line);color:white;padding:12px;border-radius:10px;font:inherit;outline:none;width:100%}input:focus,textarea:focus{border-color:var(--purple)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
-.card{background:linear-gradient(160deg,#191932,#10101e);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#8052ba}
-.photo{height:170px;background:linear-gradient(135deg,#182b48,#35134c);display:flex;align-items:center;justify-content:center;color:#c9b8e8;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.photo .placeholder{font-size:14px;text-align:center;line-height:2}
-.cardbody{padding:15px}.card h3{margin:0 0 8px;font-size:19px}.muted{color:var(--muted);font-size:13px;line-height:1.7}.trade{margin:12px 0;padding:10px;background:#0b0b19;border-radius:10px;font-size:13px}.trade b{color:#93ddff}
-.card-actions{display:flex;gap:8px}.card-actions button{flex:1}.secondary{background:#24243e;border:1px solid #3a385d;color:#eee;border-radius:10px;padding:10px;cursor:pointer}
-.empty{text-align:center;color:var(--muted);padding:35px;border:1px dashed var(--line);border-radius:15px;grid-column:1/-1}
-.admin{margin:55px 0;background:#101020;border:1px solid var(--line);border-radius:18px;padding:20px}.admin h2{margin-top:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.admin small{display:block;color:var(--muted);line-height:1.7;margin-top:10px}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px;text-align:center;line-height:1.9}
-@media(max-width:650px){nav{padding:13px 16px}nav a{margin-inline-start:8px;font-size:12px}.hero{padding:55px 0 35px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.section-head{align-items:start;flex-direction:column}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11152f">
+  <title>Maqshoor Store</title>
+  <style>
+    :root{--bg:#0b1024;--panel:#151c3b;--panel2:#1c2550;--blue:#367cff;--purple:#8757ff;--red:#ff526d;--text:#f5f6ff;--muted:#aeb8dc}
+    *{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 85% 0%,#30205e 0,transparent 32%),radial-gradient(circle at 0% 40%,#102e65 0,transparent 30%),var(--bg);color:var(--text)}
+    header{padding:22px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #ffffff18;position:sticky;top:0;background:#0b1024eF;backdrop-filter:blur(12px);z-index:5}
+    .logo{font-size:25px;font-weight:900;letter-spacing:.3px}.logo span{color:#9d7bff}.tag{color:var(--muted);font-size:13px}
+    nav{display:flex;gap:10px;flex-wrap:wrap}nav a{color:var(--text);text-decoration:none;padding:9px 13px;border-radius:12px;background:#ffffff0c;font-size:13px}
+    .hero{padding:70px 6% 48px;text-align:center}.eyebrow{color:#bdaaff;font-weight:bold}.hero h1{font-size:clamp(34px,6vw,62px);margin:14px 0;background:linear-gradient(90deg,#67a5ff,#b28aff,#ff8294);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);max-width:650px;margin:0 auto 24px;line-height:1.9}.cta{display:inline-block;background:linear-gradient(100deg,var(--blue),var(--purple));color:white;text-decoration:none;padding:13px 23px;border-radius:14px;font-weight:bold;box-shadow:0 10px 30px #5b57ff40}
+    main{padding:12px 6% 70px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:28px 0 18px}.section-head h2{margin:0;font-size:25px}.section-head p{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}.card{background:linear-gradient(150deg,#202957,#121a37);border:1px solid #ffffff18;border-radius:20px;padding:15px;box-shadow:0 14px 35px #0003}
+    .art{height:150px;border-radius:15px;background:linear-gradient(135deg,#293c80,#7545bd 65%,#a33d72);display:grid;place-items:center;font-size:48px;margin-bottom:13px;border:1px solid #ffffff20}
+    .card h3{margin:8px 0;font-size:18px}.card p{margin:0 0 14px;color:var(--muted);font-size:13px;line-height:1.7}.btn{width:100%;border:0;border-radius:12px;padding:12px;background:linear-gradient(100deg,var(--blue),var(--purple));color:white;font-weight:bold;font-size:14px;cursor:pointer}.btn:active{transform:scale(.98)}
+    .empty{border:1px dashed #8c9bda66;border-radius:18px;padding:25px;text-align:center;color:var(--muted);line-height:1.8}
+    .notice{margin-top:24px;padding:17px;border-radius:16px;background:#ff526d12;border:1px solid #ff526d45;color:#ffdbe1;font-size:13px;line-height:1.8}
+    footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #ffffff18;font-size:12px}
+    @media(max-width:650px){header{align-items:flex-start;flex-direction:column}.hero{padding-top:48px}.section-head{align-items:flex-start;flex-direction:column}}
+  </style>
 </head>
 <body>
-<header><nav><div class="logo"><span>LA</span> <b>STORE</b></div><div><a href="#items">المنتجات</a><a href="#add">أضف منتجاً</a></div></nav></header>
-<main class="wrap">
+<header>
+  <div><div class="logo">MAQSHOOR <span>STORE</span></div><div class="tag">Your trading hub</div></div>
+  <nav><a href="#divinates">ديفاينات</a><a href="#bonds">السندات</a><a href="#four">فور بدن</a></nav>
+</header>
 <section class="hero">
- <div class="eyebrow">FORTNITE • GO UP FOR BRAINROTS</div>
- <h1><span>LA STORE</span></h1>
- <p>متجر لعرض شخصيات وعناصر ماب النطّة. أضف صور منتجاتك، واكتب تفاصيل العرض، ودع الزوار يتواصلون معك للاستفسار.</p>
- <a class="btn" href="#items">تصفح المنتجات</a>
+  <div class="eyebrow">WELCOME TO</div>
+  <h1>MAQSHOOR STORE</h1>
+  <p>مكانك لاستعراض العناصر وإرسال طلبات التبادل بسهولة. اختر القسم وشاهد العناصر المتاحة.</p>
+  <a class="cta" href="#divinates">استكشف الأقسام</a>
 </section>
-<div class="notice">تنبيه: هذا الموقع نموذج لعرض المنتجات وطلبات التواصل فقط. لا تشارك كلمة مرور حساب Epic أو رموز التحقق، ولا تنفّذ أي تبادل إلا إذا كانت الطريقة مسموحة رسميًا وآمنة للطرفين.</div>
-<section id="items">
- <div class="section-head"><div><h2>المنتجات المعروضة</h2><p>صور الشخصيات والعناصر التي تضيفها بنفسك</p></div></div>
- <div class="tools"><input id="search" placeholder="ابحث عن منتج..." aria-label="بحث"><select id="sort" style="max-width:180px"><option value="new">الأحدث أولاً</option><option value="az">الاسم أ–ي</option></select></div>
- <div class="grid" id="products"></div>
-</section>
-<section class="admin" id="add">
- <h2>＋ إضافة منتج</h2>
- <div class="formgrid">
-  <input id="name" placeholder="اسم الشخصية / العنصر *">
-  <input id="offer" placeholder="السكن المطلوب أو تفاصيل العرض">
-  <input id="image" class="full" type="file" accept="image/*">
-  <textarea id="desc" class="full" rows="3" placeholder="وصف مختصر (اختياري)"></textarea>
-  <button class="btn full" id="addBtn">إضافة إلى المتجر</button>
- </div>
- <small>ملاحظة: المنتجات والصور تحفظ في هذا المتصفح على هذا الجهاز فقط. عند نشر الموقع للناس، ستحتاج لاحقًا إلى لوحة إدارة وقاعدة بيانات حتى تظهر إضافاتك للجميع.</small>
-</section>
+<main>
+  <section id="divinates">
+    <div class="section-head"><div><h2>ديفاينات</h2><p>الصور والمنتجات التي ستتم إضافتها لاحقًا</p></div></div>
+    <div class="empty">ستُضاف صور الديفاينات هنا بعد أن ترسلها.<br>سيكون تحت كل صورة زر «اطلب الآن».</div>
+  </section>
+  <section id="bonds">
+    <div class="section-head"><div><h2>السندات</h2><p>قسم السندات</p></div></div>
+    <div class="empty">القسم جاهز لإضافة المنتجات والتفاصيل لاحقًا.</div>
+  </section>
+  <section id="four">
+    <div class="section-head"><div><h2>فور بدن</h2><p>قسم فور بدن</p></div></div>
+    <div class="empty">القسم جاهز لإضافة المنتجات والتفاصيل لاحقًا.</div>
+  </section>
+  <div class="notice">تنبيه: هذا ملف واجهة أولية للعرض والتصميم. تسجيل الحسابات الفعلي، حفظ الطلبات لجميع المستخدمين، إشعارات الإدارة والمحادثات تحتاج إلى ربط الموقع بخادم وقاعدة بيانات قبل الإطلاق.</div>
 </main>
-<footer><b>LA STORE</b> — موقع مستقل من صنع صاحبه، وليس متجرًا رسميًا أو تابعًا لـ Epic Games أو Fortnite.<br>Fortnite وEpic Games علامتان تجاريتان لمالكيهما.</footer>
-<script>
-const KEY='la_store_products_v1';
-let items=[];
-try{items=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){items=[]}
-const $=id=>document.getElementById(id);
-function save(){try{localStorage.setItem(KEY,JSON.stringify(items))}catch(e){alert('مساحة التخزين ممتلئة. جرّب صورة أصغر.')}} 
-function render(){
- const q=$('search').value.trim().toLowerCase();
- let list=items.filter(x=>(x.name+' '+x.offer+' '+x.desc).toLowerCase().includes(q));
- if($('sort').value==='az')list.sort((a,b)=>a.name.localeCompare(b.name,'ar'));else list.sort((a,b)=>b.created-a.created);
- const root=$('products');root.innerHTML='';
- if(!list.length){root.innerHTML='<div class="empty">لا توجد منتجات بعد. أضف أول منتج من النموذج أدناه ✨</div>';return}
- list.forEach(x=>{
-  const card=document.createElement('article');card.className='card';
-  const photo=document.createElement('div');photo.className='photo';
-  if(x.image){const img=document.createElement('img');img.src=x.image;img.alt=x.name;photo.append(img)}
-  else{const ph=document.createElement('div');ph.className='placeholder';ph.textContent='أضف صورة المنتج من لوحة الإضافة';photo.append(ph)}
-  const body=document.createElement('div');body.className='cardbody';
-  const h=document.createElement('h3');h.textContent=x.name;
-  const d=document.createElement('div');d.className='muted';d.textContent=x.desc||'لا يوجد وصف إضافي';
-  const t=document.createElement('div');t.className='trade';t.innerHTML='<b>المطلوب مقابلها:</b> ';t.append(document.createTextNode(x.offer||'يُحدد عند التواصل'));
-  const actions=document.createElement('div');actions.className='card-actions';
-  const del=document.createElement('button');del.className='secondary';del.textContent='حذف';del.onclick=()=>{if(confirm('حذف هذا المنتج؟')){items=items.filter(y=>y.id!==x.id);save();render()}};
-  const copy=document.createElement('button');copy.className='btn';copy.textContent='نسخ تفاصيل العرض';copy.onclick=()=>{const s=`LA STORE\\n${x.name}\\nالمطلوب: ${x.offer||'يُحدد عند التواصل'}`;navigator.clipboard?.writeText(s).then(()=>alert('تم نسخ تفاصيل العرض')).catch(()=>alert(s))};
-  actions.append(copy,del);body.append(h,d,t,actions);card.append(photo,body);root.append(card);
- });
-}
-$('addBtn').onclick=()=>{
- const name=$('name').value.trim(),offer=$('offer').value.trim(),desc=$('desc').value.trim(),file=$('image').files[0];
- if(!name){alert('اكتب اسم المنتج أولاً');return}
- const finish=image=>{items.push({id:Date.now().toString(),name,offer,desc,image,created:Date.now()});save();$('name').value='';$('offer').value='';$('desc').value='';$('image').value='';render();alert('تمت إضافة المنتج إلى هذا الجهاز')};
- if(file){if(file.size>1200000){alert('اختر صورة أصغر من 1.2 MB حتى لا تمتلئ مساحة المتصفح.');return}const reader=new FileReader();reader.onload=()=>finish(reader.result);reader.readAsDataURL(file)}else finish('');
-};
-$('search').addEventListener('input',render);$('sort').addEventListener('change',render);render();
-</script>
+<footer>MAQSHOOR STORE · Unofficial community website · Not affiliated with Epic Games or Fortnite</footer>
 </body>
 </html>
